@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Employee</h2>
+<form method="POST" class="card card-body">
+    <input class="form-control mb-3" name="name" placeholder="Full name" required>
+    <input class="form-control mb-3" type="email" name="email" placeholder="Email" required>
+    <input class="form-control mb-3" name="department" placeholder="Department" required>
+    <input class="form-control mb-3" name="phone" placeholder="Phone number" required>
+    <button class="btn btn-primary">Save Employee</button>
+</form>
+{% endblock %}

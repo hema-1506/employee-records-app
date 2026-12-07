@@ -1,0 +1,17 @@
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #263445;
+    font-weight: 600;
+}
+
+.card {
+    max-width: 650px;
+}
+
+.table {
+    background: white;
+}
